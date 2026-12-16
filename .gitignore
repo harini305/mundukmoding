@@ -1,0 +1,9 @@
+node_modules
+.next
+.vercel
+.env*
+docs
+scripts
+content-review.md
+.taste-skill
+qa-shots
